@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name" : "쇼핑몰 이미지 가져오기",
+    "version" : "1.0",
+    "permissions" : ["scripting", "sidePanel", "activeTab"],
+    "action": {
+        "default_title": "사이드패널 열기"
+    },
+    "side_panel": {
+        "default_path" : "popup.html"
+    },
+    "background":{
+        "service_worker": "background.js"
+    },
+    "host_permissions":[
+        "https://*/",
+        "http://*/*"
+    ]
+}
